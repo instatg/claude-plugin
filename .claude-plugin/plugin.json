@@ -1,6 +1,6 @@
 {
   "name": "instatg",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your InstaTG Telegram shop from Claude: products from photos, the day's orders, shipping.",
   "author": { "name": "InstaTG" },
   "homepage": "https://instatg.com",
@@ -9,5 +9,5 @@
   "supportUrl": "mailto:support@instatg.com",
   "privacyPolicyUrl": "https://instatg.com/en/privacy",
   "termsOfServiceUrl": "https://instatg.com/en/terms",
-  "license": "proprietary"
+  "license": "MIT"
 }
