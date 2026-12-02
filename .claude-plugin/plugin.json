@@ -1,0 +1,13 @@
+{
+  "name": "instatg",
+  "version": "1.0.0",
+  "description": "Run your InstaTG Telegram shop from Claude: products from photos, the day's orders, shipping.",
+  "author": { "name": "InstaTG" },
+  "homepage": "https://instatg.com",
+  "icon": "assets/icon.png",
+  "documentationUrl": "https://instatg.com/uk/guides/instatg-u-claude",
+  "supportUrl": "mailto:support@instatg.com",
+  "privacyPolicyUrl": "https://instatg.com/en/privacy",
+  "termsOfServiceUrl": "https://instatg.com/en/terms",
+  "license": "proprietary"
+}

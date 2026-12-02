@@ -1,0 +1,8 @@
+{
+  "name": "instatg",
+  "owner": { "name": "InstaTG" },
+  "metadata": { "description": "InstaTG's plugin for Claude: run your Telegram shop from Claude." },
+  "plugins": [
+    { "name": "instatg", "source": "./", "description": "Run your InstaTG Telegram shop from Claude: products from photos, the day's orders, shipping." }
+  ]
+}
