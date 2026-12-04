@@ -1,6 +1,6 @@
 {
   "name": "instatg",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Run your InstaTG Telegram shop from Claude: products from photos, the day's orders, shipping.",
   "author": { "name": "InstaTG" },
   "homepage": "https://instatg.com",

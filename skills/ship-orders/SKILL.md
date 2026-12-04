@@ -15,14 +15,14 @@ orders are several single moves, one call each.
 
 For each named order:
 
-1. Call `read_order` with its `number`. Its `next` lists the statuses it can move
-   to now.
-2. If the status the merchant asked for is in `next`, or the order already has
-   it, call `move_order` with the `number` and `to` set to confirmed, shipped or
-   done. The buyer is told as when the merchant does it in the admin.
-3. If the order cannot move there, or `move_order` is refused, do not try another
-   status. Report the order's number, its current status and the reason the shop
-   gave.
+1. Call `move_order` with the `number` and `to` set to confirmed, shipped or
+   done. The shop moves the order only where it may go now; the buyer is told as
+   when the merchant does it in the admin. An order that already has that status
+   comes back as it is, and the buyer is not told again: report it as already
+   there.
+2. If `move_order` is refused, do not try another status. Unless the shop says
+   there is no such order, call `read_order` with the `number` for its current
+   status; report the order's number, that status and the reason the shop gave.
 
 Then report, order by order, what moved and what did not.
 

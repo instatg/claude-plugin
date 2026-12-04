@@ -9,15 +9,15 @@ Answer the merchant in the language they write in.
 
 ## Find exactly what the merchant named
 
-1. Call `read_catalog` with a `query` from the merchant's words. Follow
-   `nextCursor` until it is empty before deciding what matches: a page can come
-   back empty while more pages follow.
-2. Call `read_product` on each candidate to see its variants, their `values` and
-   their `quantity`.
-3. If the words match more than one product, or more than one variant of a
+1. Call `read_catalog` with a `query` from the merchant's words. Each product
+   it returns carries its variants with their `id`, `values` and `quantity`, so
+   no other call is needed to see them. Follow `nextCursor` until it is empty
+   before deciding what matches: a page can come back empty while more pages
+   follow.
+2. If the words match more than one product, or more than one variant of a
    product, ask which, listing the matches by name and values. Change nothing
    until the merchant answers.
-4. If nothing matches, say so and ask.
+3. If nothing matches, say so and ask.
 
 ## Change only that
 
